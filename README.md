@@ -20,7 +20,7 @@ Our vision is that a _good_ agentic framework should be:
 * **Community Driven** – AI should be available for everyone, and everyone should be able to
   contribute.
 
-We do consulting. We are not a software house. We are not a product company. We are not a 
+We do consulting, we are not a software house. We are not a product company. We are not a 
 service or hosting provider. We make our living by helping large organisations to make the 
 best use of AI. We are the company where Next is Made Real.
 
