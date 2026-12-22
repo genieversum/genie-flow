@@ -63,7 +63,7 @@ test = [
     "pytest-docker",
 ]
 permanent = [
-    "fsspec~=2026.2.0",
+    "fsspec~=2026.6.0",
 ]
 permanent_postgres = [
     "psycopg[binary]~=3.3.2",
